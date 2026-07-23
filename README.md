@@ -40,4 +40,3 @@ A complete, console-based **Employee Management System** built with **Core Java 
 - **Version Control:** Git & GitHub
 - **SQL Features:** PRIMARY KEY, UNIQUE, CHECK (salary > 0), DEFAULT SYSDATE, SEQUENCE
 
-### 📂 Project Structure
