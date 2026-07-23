@@ -11,19 +11,11 @@
 
 A complete, console-based **Employee Management System** built with **Core Java and Oracle 11g XE**. Demonstrates Enterprise-level skills in Full CRUD, JDBC, PreparedStatement, DAO Pattern, and Oracle Constraints.
 
-This is **UPGRADE from Project 13** - Now with **UPDATE + SEARCH** operations implemented!
-
 ### ✨ Live Demo
+![Demo 1 ](screenshots/demo1.png)
+![Demo 2 ](screenshots/demo2.png)
+![Demo 3](screenshots/demo3.png)
 
-**Demo 1 - Oracle SQL*Plus - Table & Data Proof**
-Table `employees` with PRIMARY KEY, UNIQUE, CHECK, DEFAULT SYSDATE + Sequence `emp_seq` starting from 1001
-
-![Demo 1 - Oracle SQLPlus](screenshots/demo1.png)
-
-**Demo 2 - Java Console Output - Full CRUD Proof**
-Flow: Show All (4 Employees) -> Add New Employee -> Update Salary to 10 LPA -> Delete Employee -> Search by ID -> Exit
-
-![Demo 2 - Java Console Output](screenshots/demo2.png)
 
 ### 🚀 Key Features
 
